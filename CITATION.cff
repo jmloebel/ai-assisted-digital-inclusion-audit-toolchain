@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this toolchain, please cite the accompanying HCII 2026 publication."
+type: software
+title: "AI-Assisted Digital Inclusion Audit Toolchain"
+authors:
+  - family-names: Gittens
+    given-names: Curtis L.
+    orcid: "https://orcid.org/0000-0001-9481-4125"
+    affiliation: "The University of the West Indies Cave Hill Campus"
+  - family-names: Loebel
+    given-names: Jens-Martin
+    orcid: "https://orcid.org/0000-0002-8960-1042"
+    affiliation: "Magdeburg-Stendal University of Applied Sciences"
+repository-code: "https://github.com/jmloebel/ai-assisted-digital-inclusion-audit-toolchain"
+license: MIT
+version: 1.0.0
+date-released: 2026-01-31
+abstract: |
+  Reproducible AI-assisted toolchain for auditing older-adult digital inclusion
+  across government websites and multimodal Instagram content. The scripts collect
+  public Instagram artifacts, enrich image and video media with OCR and offline
+  speech-to-text derivatives, and compile traceable JSON corpora for subsequent
+  audit analysis.
+keywords:
+  - digital inclusion
+  - older adults
+  - accessibility
+  - audit toolchain
+  - multimodal analysis
+  - government digital services
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Gittens
+      given-names: Curtis L.
+      orcid: "https://orcid.org/0000-0001-9481-4125"
+    - family-names: Loebel
+      given-names: Jens-Martin
+      orcid: "https://orcid.org/0000-0002-8960-1042"
+  editors:
+    - family-names: Gao
+      given-names: Qin
+    - family-names: Zhou
+      given-names: Jia
+  title: "An AI-Assisted Toolchain for Auditing Older-Adult Digital Inclusion Across Government Websites and Instagram: A Barbados Case Study"
+  collection-title: "Human Aspects of IT for the Aged Population. HCII 2026"
+  conference:
+    name: "HCI International 2026"
+  publisher:
+    name: "Springer"
+  location: "Cham"
+  year: 2026
+  volume: "16735"
+  doi: "10.1007/978-3-032-30421-6_5"
+  url: "https://doi.org/10.1007/978-3-032-30421-6_5"
+  notes: "Lecture Notes in Computer Science, vol. 16735."
